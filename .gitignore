@@ -1,0 +1,16 @@
+node_modules
+dist
+.dev.log
+.build2.txt
+.DS_Store
+*.local
+
+# Go / Wails 打包产物
+build/bin/
+release/
+*.exe
+wailsjs/
+package.json.md5
+
+# WorkBuddy 本地会话数据（非项目源码）
+.workbuddy/

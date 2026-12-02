@@ -1,0 +1,20 @@
+{
+  "$schema": "https://wails.io/schemas/config.v2.json",
+  "name": "chord-finder",
+  "outputfilename": "ChordFinder",
+  "frontend:dir": ".",
+  "frontend:install": "npm install",
+  "frontend:build": "npm run build",
+  "frontend:dev:watcher": "npm run dev",
+  "frontend:dev:serverUrl": "http://localhost:5173",
+  "author": {
+    "name": "chord-finder"
+  },
+  "info": {
+    "companyName": "chord-finder",
+    "productName": "和弦查找器",
+    "productVersion": "1.0.0",
+    "copyright": "Copyright © 2026",
+    "comments": "虚拟钢琴和弦识别 / 调性可视化"
+  }
+}
